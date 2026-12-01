@@ -26,6 +26,13 @@
         S('Pierna A', ['prensa', 'curl_femoral', 'hip_thrust', 'ext_pierna', 'abductor', 'abdominal']),
         S('Torso B', ['press_inc_mancuernas', 'remo_polea', 'pec_deck', 'laterales', 'curl_biceps', 'triceps_polea']),
         S('Pierna B', ['sentadilla_smith', 'rdl', 'hip_thrust', 'curl_femoral', 'hiperext', 'plancha'])] },
+    { id: 'gym4bp', where: 'gym', name: 'Por músculo: pecho, espalda, pierna, brazos · 4 días', level: 'Intermedio', days: [1, 2, 4, 5],
+      desc: 'Un día para cada grupo: pecho, espalda, pierna y hombros con brazos. Clásica y fácil de seguir.',
+      sessions: [
+        S('Pecho y tríceps', ['press_pecho_maq', 'press_inc_mancuernas', 'pec_deck', 'cruce_polea', 'triceps_polea', 'triceps_cuerda']),
+        S('Espalda y bíceps', ['jalon', 'remo_pecho', 'remo_polea', 'remo_mancuerna', 'curl_biceps', 'curl_polea']),
+        S('Pierna y glúteo', ['prensa', 'sentadilla_smith', 'curl_femoral', 'ext_pierna', 'hip_thrust', 'abductor']),
+        S('Hombros, brazos y abdomen', ['press_hombro_maq', 'laterales', 'laterales_polea', 'curl_biceps', 'triceps_polea', 'abdominal', 'plancha'])] },
     { id: 'gym3ppl', where: 'gym', name: 'Empuje / Tirón / Pierna · 3 días', level: 'Intermedio', days: [1, 3, 5],
       desc: 'Un día para empujar (pecho, hombro, tríceps), uno para tirar (espalda, bíceps) y uno de pierna.',
       sessions: [
